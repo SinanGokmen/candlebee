@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order flow screener · CandleBee</title>
+<meta name="description" content="Free, open-source order flow terminal: footprint, CVD, liquidity heatmap, Multi TF and scored confirmations for crypto, metals and oil perpetuals.">
+<meta property="og:title" content="CandleBee · Custom trading videos, paid per video">
+<meta property="og:description" content="Short, voiced trading explainers built on real market data. Priced per finished video, from $15.">
+<meta property="og:image" content="https://sinangokmen.github.io/candlebee/media/brand/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="media/brand/mark-128.png" alt="" width="34" height="34">CANDLEBEE</a>
+    <nav class="nav" aria-label="Main">
+      <a href="./">Home</a>
+      <a href="work.html">Work</a>
+      <a href="tools.html" aria-current="page">Tools</a>
+      <a href="./#pricing">Pricing</a>
+      <a href="./#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Tools</p>
+      <h1>Order flow screener</h1>
+      <p class="lead">A real-time order flow terminal for crypto, gold, silver and oil perpetuals, running in the browser on public exchange feeds. It is the tool behind the order-flow views in our videos, and it is free and open source.</p>
+      <div class="actions" style="margin:22px 0 8px">
+        <a class="btn btn-gold" id="demo-link" href="https://github.com/SinanGokmen/order-flow-screener#readme">Live demo</a>
+        <a class="btn" href="https://github.com/SinanGokmen/order-flow-screener">Source on GitHub</a>
+      </div>
+      <p class="muted" id="demo-note">The hosted demo is being set up; until then the README shows how to run it locally in two commands.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid-2">
+      <div class="card">
+        <h3>What it shows</h3>
+        <ul class="ticks">
+          <li>Footprint candles (bid × ask, delta, volume) with diagonal imbalances, stacked imbalances and POC</li>
+          <li>Cumulative delta, VWAP bands, session volume profile and prior-day levels</li>
+          <li>Resting-liquidity heatmap, big-print and liquidation bubbles, absorption and iceberg markers</li>
+          <li>Multi TF view: one instrument on up to four intervals at once</li>
+          <li>Scored confirmations on candle close, with alerts and notifications</li>
+          <li>Candle history at open, plus the last minutes rebuilt as a real footprint</li>
+          <li>Binance, Bybit, OKX, Bitget and more; crypto plus gold, silver, WTI and Brent perpetuals</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Credits and license</h3>
+        <p>The screener is a fork of <a href="https://github.com/zadescoxp/order-flow-screener">order-flow-screener</a> by <b>zadescoxp</b>, released under the Apache License 2.0. The original LICENSE is kept, and our changes are listed in the README.</p>
+        <h3 style="margin-top:20px">Our changes</h3>
+        <ul class="ticks">
+          <li>Binance REST relay, full-depth Binance book, per-venue latency (p50 / p99)</li>
+          <li>Feed keeps running in background tabs</li>
+          <li>WTI and Brent crude oil perpetuals</li>
+          <li>Multi TF view, scored confirmations, diagonal imbalance</li>
+          <li>History at open and scroll-back loading</li>
+          <li>Upstream analytics tag removed</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="callout">
+        <h3>A note on what you see</h3>
+        <p style="margin:0">Order flow on a crypto perpetual shows that venue's own traders, not the futures exchange of the underlying (for example COMEX gold or NYMEX crude). Signals and confirmations are rule-based and not statistically validated. Educational content, not financial advice.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p class="disclaimer">Educational content, not financial advice. Trading involves risk.</p>
+    <div class="row">
+      <span>© 2026 CandleBee</span>
+      <a href="mailto:sinangokmen07203@gmail.com">sinangokmen07203@gmail.com</a>
+      <a href="tools.html">Order flow screener</a>
+      <a href="CandleBee_Custom_Videos_Proposal.pdf" download>Proposal PDF</a>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
