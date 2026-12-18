@@ -2,7 +2,7 @@
 
 Static website for CandleBee: custom short trading videos, paid per video.
 
-Live: https://sinangokmen.github.io/candlebee/
+Live: https://candlebee.vercel.app/
 
 - `index.html`: what we make, formats, pricing, process, contact
 - `work.html`: short clips from CandleBee videos
